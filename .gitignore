@@ -50,3 +50,11 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+/.idea/.gitignore
+/.agentbridge/conversation.db
+/.agentbridge/conversation.db-shm
+/.agentbridge/conversation.db-wal
+/.idea/editor.xml
+/.idea/misc.xml
+/owonb35
+/.idea/vcs.xml
